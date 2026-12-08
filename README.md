@@ -1,4 +1,4 @@
-Villalobos Alvarado Alma Belen.
+#Villalobos Alvarado Alma Belen.
 
 # Agente de Regresión Polinomial (PRAgent)
 
