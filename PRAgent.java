@@ -3,14 +3,12 @@ import jade.core.behaviours.OneShotBehaviour;
 import java.util.Locale;
 
 public class PRAgent extends Agent {
-
-  
     private double[] x = {25, 40, 55, 65, 80, 100, 115};
     private double[] y = {60, 68, 74, 78, 88, 95, 96};
 
-    private int gradoMax = 3;  
-    private int gradoOptimo = 3; 
-    private double xNuevo = 65;   
+    private int gradoMax = 3;
+    private int gradoOptimo = 3;
+    private double xNuevo = 65;
 
     protected void setup() {
         System.out.println("Agente " + getLocalName() + " iniciado: Regresion Polinomial");
@@ -57,8 +55,6 @@ public class PRAgent extends Agent {
             }
         });
     }
-
- 
     private double[] ajustar(double[] x, double[] y, int grado) {
         int m = grado + 1;
         double[][] A = new double[m][m + 1];
@@ -125,8 +121,6 @@ public class PRAgent extends Agent {
         }
         return sb.toString();
     }
-
-  
     private double pValorF(double f, int d1, int d2) {
         return betaI(d2 / 2.0, d1 / 2.0, d2 / (d2 + d1 * f));
     }
